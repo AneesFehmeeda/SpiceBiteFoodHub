@@ -1,1 +1,63 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+<meta charset="UTF-8" /> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+<title>SpiceBite - Online Food Management System</title> 
+<link rel="stylesheet" href="style.css" />
+</head>
+<body> <!-- Header & Navigation --> 
+<header class="navbar"> 
+<div class="logo">SpiceBite <span>FoodHub</span></div> 
+<nav> 
+<a href="#menu">Menu</a>
+<a href="#admin">Admin Panel</a> 
+<button id="cart-btn" class="btn-primary"> 
+  Cart (<span id="cart-count">0</span>) 
+</button> 
+</nav> 
+</header>
+<!-- Hero Section --> <section class="hero"> <h1>Fresh &amp; Delicious Food Delivered Fast</h1> 
+<p>Order your favorite meals online or manage restaurant menu items easily.</p> 
+<div class="filter-bar"> 
+<button class="filter-btn active" data-category="all">All Items</button>
+<button class="filter-btn" data-category="Main Course">Main Course</button> 
+<button class="filter-btn" data-category="Fast Food">Fast Food</button> 
+<button class="filter-btn" data-category="Dessert">Dessert</button> 
+</div> 
+</section> 
+<!-- Food Menu Grid --> 
+<main id="menu" class="container"> 
+<h2>Popular Menu Items</h2> 
+<div id="food-grid" class="food-grid"> 
+<!-- Food cards dynamically rendered via script.js --> 
+</div> 
+</main> 
+<!-- Admin Panel: Add New Food Item --> <section id="admin" class="container admin-section"> 
+<h2>Restaurant Admin - Add New Dish</h2> 
+<form id="add-food-form" class="admin-form"> <input type="text" id="food-name" placeholder="Dish Name (e.g., Chicken Biryani)" required /> 
+<select id="food-category" required> 
+<option value="Main Course">Main Course</option> 
+<option value="Fast Food">Fast Food</option> <option value="Dessert">Dessert</option> 
+</select> 
+<input type="number" id="food-price" placeholder="Price (INR)" min="10" required /> <input type="url" id="food-image" placeholder="Food Image URL (Unsplash/Direct JPG)" required /> 
+<button type="submit" class="btn-primary">Add Dish to Menu</button> 
+</form> 
+</section>
+<!-- Slide-out Cart Modal --> 
+<div id="cart-modal" class="modal hidden"> 
+<div class="modal-content"> 
+<div class="modal-header"> 
+<h3>Your Food Order</h3> 
+<button id="close-cart" class="close-btn">&times;</button> 
+</div> 
+<div id="cart-items" class="cart-items"></div> <div class="cart-footer"> 
+<p>Total Amount: <strong>&#8377;<span id="cart-total">0</span></strong></p> 
+<button id="checkout-btn" class="btn-success">Place Order</button> 
+</div> 
+</div> 
+</div> 
+<script src="script.js"></script>
+</body>
+</html>
