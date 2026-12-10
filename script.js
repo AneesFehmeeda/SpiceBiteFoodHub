@@ -123,7 +123,8 @@ alert("New dish added to the menu!");
 filterBtns.forEach((btn) => { btn.addEventListener("click", () => { filterBtns.forEach((b) => b.classList.remove("active")); btn.classList.add("active"); renderMenu(btn.dataset.category); 
 });
 });
-// Cart Modal Events cartBtn.addEventListener("click", () => cartModal.classList.remove("hidden"));
+// Cart Modal Events 
+cartBtn.addEventListener("click", () => cartModal.classList.remove("hidden"));
 closeCartBtn.addEventListener("click", () => cartModal.classList.add("hidden"));
 checkoutBtn.addEventListener("click", () => { 
 if (cart.length === 0) { 
