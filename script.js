@@ -133,7 +133,8 @@ return;
 } 
 alert("Order Placed Successfully! Thank you for ordering with SpiceBite."); 
 cart = []; 
-updateCartUI(); cartModal.classList.add("hidden");
+updateCartUI();
+cartModal.classList.add("hidden");
 });
 // Initial Load
 renderMenu();
