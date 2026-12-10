@@ -131,7 +131,7 @@ if (cart.length === 0) {
 alert("Please add food items to your cart first!"); 
 return; 
 } 
-alert("Order Placed Successfully! Thank you for ordering with SpiceBite."); 
+alert("Order Placed Successfully! Thank you for ordering with SpiceBite.");
 cart = []; 
 updateCartUI();
 cartModal.classList.add("hidden");
