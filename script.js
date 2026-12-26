@@ -40,6 +40,13 @@ name: "cheese cake",
 category: "Dessert",
 price: 120,
 image:"https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=800&q=80"
+},
+{
+id: 7,
+name: "spicy Noodles",
+category: "Fast Food",
+price: 100,
+image:"https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80"
 }
 ];
 let cart = [];
