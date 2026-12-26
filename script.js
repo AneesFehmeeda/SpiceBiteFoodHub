@@ -34,6 +34,13 @@ category: "Dessert",
 price: 130, 
 image:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" 
 }
+{
+id:6,
+name: "cheese cake",
+category: "Dessert",
+price: 120,
+image:"https://share.google/f10FhJiM6SRLIlv5A"
+}
 ];
 let cart = [];
 // DOM References
