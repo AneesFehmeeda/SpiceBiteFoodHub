@@ -35,7 +35,7 @@ price: 130,
 image:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" 
 },
 {
-id:6,
+id: 6,
 name: "cheese cake",
 category: "Dessert",
 price: 120,
