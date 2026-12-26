@@ -33,13 +33,13 @@ name: "Chocolate Lava Brownie",
 category: "Dessert", 
 price: 130, 
 image:"https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" 
-}
+},
 {
 id:6,
 name: "cheese cake",
 category: "Dessert",
 price: 120,
-image:"https://share.google/f10FhJiM6SRLIlv5A"
+image:"https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=800&q=80"
 }
 ];
 let cart = [];
